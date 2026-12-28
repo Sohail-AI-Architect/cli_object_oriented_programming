@@ -1,50 +1,37 @@
-CLI Object Oriented Programming
-📌 Description
+# Object-oriented TypeScript CLI
 
-cli_object_oriented_programming is a Command Line Interface (CLI) project built using TypeScript.
-It demonstrates the core principles of Object-Oriented Programming (OOP) such as:
+Follow a terminal conversation to see how classes hold state.
 
-✅ Classes & Objects
+[![CI](https://github.com/Sohail-AI-Architect/cli_object_oriented_programming/actions/workflows/ci.yml/badge.svg)](https://github.com/Sohail-AI-Architect/cli_object_oriented_programming/actions/workflows/ci.yml) ![TypeScript](https://img.shields.io/badge/TypeScript-155e75?style=flat-square) ![Node.js](https://img.shields.io/badge/Node.js-374151?style=flat-square) ![License](https://img.shields.io/badge/license-MIT-166534)
 
-✅ Inheritance
+[Check runs](https://github.com/Sohail-AI-Architect/cli_object_oriented_programming/actions) · [Report an issue](https://github.com/Sohail-AI-Architect/cli_object_oriented_programming/issues)
 
-✅ Encapsulation
+## How it works
 
-✅ Polymorphism
+Inquirer collects answers and the class methods determine what the program prints.
 
-✅ Abstraction
+## Run locally
 
-This project helps beginners understand OOP concepts with simple, interactive CLI examples.
+Use Node.js 24 and npm.
 
-🚀 Installation
-
-Clone the repository
-
-git clone https://github.com/your-username/cli_object_oriented_programming.git
-
-
-Navigate to the project folder
-
+~~~sh
+git clone https://github.com/Sohail-AI-Architect/cli_object_oriented_programming.git
 cd cli_object_oriented_programming
+npm ci --ignore-scripts
+node index.js
+~~~
 
+Change one answer on a second run to compare the output.
 
-Install dependencies
+No environment keys are required for this example.
 
-npm install
+## Verify changes
 
-▶️ Usage
+~~~sh
+npm ci --ignore-scripts
+node --check index.js
+~~~
 
-Run the program with:
+## Attribution
 
-npx ts-node index.ts
-
-📦 Dependencies
-
-inquirer
- – For interactive CLI
-
-typescript
- – TypeScript compiler
-
-ts-node
- – To run TypeScript files directly
+The package credits Syeda Shanzay as the author.
